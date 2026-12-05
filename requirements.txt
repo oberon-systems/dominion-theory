@@ -2,5 +2,5 @@
 commitizen==4.20.1
 pre-commit==4.7.0
 pytest==9.2.0
-pytest-testmon==2.3.1
+pytest-testmon==2.4.1
 wyld-cz==0.5.0
